@@ -1,4 +1,4 @@
-* How to use this library
+# How to use this library
 
 This page explains how to use this library on electron.
 
@@ -20,13 +20,12 @@ fs.readFile("test.spc", (err, data) => {
 
 // supported some game-music-emu api.
 // use after loadData().
-//console.log("warning", player.warning);
 //console.log("identify", GME.identifyExtension("nsf"));
 //console.log("systemName", player.system);
 //console.log("isMultitrack", player.isMultitrack);
 //console.log("trackCount", player.trackCount);
 //console.log("voiceCount", player.voiceCount);
 //console.log("voiceName", player.voiceName(0));
-//let trackInfo = player.trackInfo(1);
+//let trackInfo = player.trackInfo(0);
 //console.log(trackInfo);
 ```
